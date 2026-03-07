@@ -3,9 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/styles.css">
     <title>Document</title>
 </head>
 <body>
-    <h1>Proyecto M1</h1>
+
+<header>
+<h1>Simón Valenzuela</h1>
+</header>
+
+<section>
+<div class="primero">
+<h3>Sobre mi:</h3>
+
+<p>Me llamo Simón Valenzuela, soy un chico de 18 años nacido en Córdoba Argentina.
+    Actualmente estoy haciendo un curso de programación<br> Full Stack en Henry, mis pasatiempos
+    y hobbys son jugar videojuegos, tocar la guitarra eléctrica y escuchar música específicamente
+     Rock nacional.<br> Mis juegos favorito son Resident Evil, Fortnite y Hell let loose, además de ello 
+     me considero muy fan de la banda de rock Soda Stereo y de Gustavo Cerati, es mi mayor
+     influencia en el mundo musical. Mi mayor meta es egresarme en Henry, conseguir un trabajo y 
+     progresar.</p>
+</div>
+</section>
+
+<section class="segundo">
+<h3>Mis tecnologias favoritas</h3>
+
+<article class="imagenes">
+<div class="tarjeta1">
+<img class="img1" src="./assets/img/HTML-img.webp">
+<h1 class="title">HTML</h1>
+</div>
+
+<div class="tarjeta2">
+<img class="img2" src="./assets/img/CSS-img.png">
+<h1 class="title">CSS</h1>
+</div>
+
+<div class="tarjeta3">
+<img class="img3" src="./assets/img/javascript-img.png">
+<h1 class="title">JavaScript</1>
+</div>
+</article>
+</section>
+
+</section>
+<section class="formulario">
+<h2 id="actividades">Agregar nueva actividad</h2>
+
+<form class="actividades-form" id="activiadesForm">
+
+<div class="campo">
+<label for="title">Título</label>
+<input name="title" type="text" id="title" placeholder="Ej: Futbol.">
+</div>
+
+<br>
+
+<div class="campo">
+<label for="description">Descripción</label>
+<textarea name="description" id="description" placeholder="Describe la actividad."></textarea>
+</div>
+
+<br>
+
+<div class="campo">
+<label for="imgUrl">URL de la imagen</label>
+<input name="imgUrl" type="text" id="imgUrl" placeholder="Pega la URL de la actividad.">
+</div>
+
+<button>Agregar actividad</button>
+
+</form>
+</section>
+<div id="contenedorActividades">
+</div>
+
+<script src="./scripts/index.js"></script>
 </body>
 </html>

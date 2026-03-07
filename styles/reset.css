@@ -1,0 +1,78 @@
+/* ==========================
+   RESET CSS PROFESIONAL
+   ========================== */
+
+/* 1. Box sizing universal */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Eliminar márgenes y paddings por defecto */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Configuración base del HTML */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+/* 4. Configuración base del body */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 5. Eliminar estilos de listas */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 6. Eliminar estilos por defecto en enlaces */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 7. Mejorar imágenes y medios */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 8. Heredar fuente en formularios */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 9. Eliminar bordes en botones */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* 10. Evitar desbordes de texto largos */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}

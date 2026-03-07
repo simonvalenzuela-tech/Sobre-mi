@@ -1,0 +1,145 @@
+body {
+    background-image: url(https://4.bp.blogspot.com/-ISMSPfAspPg/UHNvuCcWURI/AAAAAAAABgA/hwL8mcFjjO4/s1600/Abstracto%2BAzul.jpg)
+    ;
+}
+
+body > header > h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 50px;
+    color: white;
+}
+
+
+.primero {
+    background-color: rgb(100, 180, 201);
+    margin-top: 20px;
+    margin-left: 330px;
+    margin-right: 330px;
+    border-radius: 25px;
+}
+
+div > h3 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    margin-left: 50px;
+}
+
+div > p {
+    text-align: center;
+    font-size: 15px;
+}
+
+.segundo {
+    background-color: rgb(100, 180, 201);
+    margin-top: 20px;
+    margin-left: 330px;
+    margin-right: 330px;
+    border-radius: 25px;
+    height: 320px;
+}
+
+.imagenes {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.imagenes :hover {
+    transform: translateY(-10px) scale(1.05)
+}
+
+section > h3 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 50px;
+    font-size: 20px;
+}
+
+.title {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+.tarjeta1 {
+    background-color: rgb(252, 252, 252);
+    border-radius: 20px;
+}
+
+.img1 {
+     width: 150px;
+     height: 150px;
+     margin: 20px;
+}
+
+
+
+.img2 {
+     width: 160px;
+     height: 150px;
+     margin: 20px;
+}
+
+.tarjeta2 {
+    background-color: rgb(252, 252, 252);
+    border-radius: 20px;
+}
+
+
+.img3 {
+     width: 150px;
+     height: 150px;
+     margin: 20px;
+}
+
+.tarjeta3 {
+    background-color: rgb(252, 252, 252);
+    border-radius: 20px;
+}
+
+section > h2 {
+    margin-left: 50px;
+}
+
+.formulario {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(100, 180, 201);
+    margin-top: 20px;
+    margin-left: 330px;
+    margin-right: 330px;
+    border-radius: 25px; 
+}
+
+.formulario input,
+.formulario textarea {
+    width: 820px;
+    padding: 10px;
+    resize: none;
+    border-radius: 5px;
+}
+
+.actividades-form {
+    margin-left: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+button {
+    justify-content: center;
+    display: flex;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    width: 150px;
+    padding: 8px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+    margin-left: 330px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
