@@ -32,7 +32,7 @@ const repository = new Repository();
 
 const activityToElement = ({ id, title, description, imgUrl }) => {
   const cardContainer = document.createElement("div");
-  cardContainer.classList.add("card-actividad");
+  cardContainer.classList.add("activity-card-container");
 
   const cardTitle = document.createElement("h3");
   const cardDescription = document.createElement("p");
@@ -67,7 +67,7 @@ const addToDOM = () => {
   );
 };
 
-const actividadesForm = document.getElementById("activiadesForm"); 
+const actividadesForm = document.getElementById("actividadesForm"); 
 
 const submitHandler = (event) => {
   event.preventDefault();
@@ -86,8 +86,11 @@ const submitHandler = (event) => {
 actividadesForm.addEventListener("submit", submitHandler);
 
 const confirmarNombre = document.getElementById("confirmarNombre");
-confirmarNombre.addEventListener("click", () => {
-  const nombre = document.getElementById("nombre").value;
-  if (!nombre) return alert("Por favor ingresá tu nombre.");
-  document.getElementById("nombreVisitante").textContent = nombre;
-});
+
+if (confirmarNombre) {
+  confirmarNombre.addEventListener("click", () => {
+    const nombre = document.getElementById("nombre").value;
+    if (!nombre) return alert("Por favor ingresá tu nombre.");
+    document.getElementById("nombreVisitante").textContent = nombre;
+  });
+}

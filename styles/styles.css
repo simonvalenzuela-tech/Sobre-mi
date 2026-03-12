@@ -1,15 +1,25 @@
 body {
-    background-image: url(https://4.bp.blogspot.com/-ISMSPfAspPg/UHNvuCcWURI/AAAAAAAABgA/hwL8mcFjjO4/s1600/Abstracto%2BAzul.jpg)
-    ;
+    background-color: rgb(87, 226, 226);
 }
 
 body > header > h1 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: center;
-    font-size: 50px;
-    color: white;
+    font-size: 70px;
+    color: black;
 }
 
+section > div > h3 {
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-size: 40px;
+}
+
+.yo-img { 
+    display: flex;
+    margin-left: 205px;
+    width: 500px;
+    border-radius: 30px;
+}
 
 .primero {
     background-color: rgb(100, 180, 201);
@@ -21,7 +31,7 @@ body > header > h1 {
 
 div > h3 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    font-size: 20px;
+    font-size: 25px;
     margin-left: 50px;
 }
 
@@ -61,6 +71,7 @@ section > h3 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: center;
 }
+
 .tarjeta1 {
     background-color: rgb(252, 252, 252);
     border-radius: 20px;
@@ -71,8 +82,6 @@ section > h3 {
      height: 150px;
      margin: 20px;
 }
-
-
 
 .img2 {
      width: 160px;
@@ -108,6 +117,7 @@ section > h2 {
     margin-left: 330px;
     margin-right: 330px;
     border-radius: 25px; 
+    height: 380px;
 }
 
 .formulario input,
@@ -123,7 +133,7 @@ section > h2 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
-button {
+section > form > button {
     justify-content: center;
     display: flex;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
@@ -135,11 +145,68 @@ button {
     border-radius: 5px;
     margin: 10px;
     margin-left: 330px;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
 }
 
 .campo {
     display: flex;
     flex-direction: column;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.activities-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.activity-card-container {
+    align-self: center;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    width: 600px;
+    height: 500px;
+    gap: 30px;
+    margin-top: 20px; 
+}
+
+.activity-card-container > h3 {
+    text-align: center;
+    justify-content: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 50px;
+    
+}
+
+.activity-card-container > p {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.activity-card-container > img {
+    height: 300px;
+    margin-left: 38px;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+
+.activity-card-container > button {
+    justify-content: center;
+    display: flex;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    width: 150px;
+    padding: 8px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+    margin-left: 230px;
+    transition: transform 0.1s ease, box-shadow 0.1s ease; 
+}
+
+button :hover {
+    transform: translateY(-10px) scale(1.05)
 }
 
